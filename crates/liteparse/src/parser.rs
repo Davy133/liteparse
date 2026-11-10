@@ -450,6 +450,7 @@ impl LiteParse {
             despeckle_scans: self.config.ocr_despeckle_scans,
             request_fields: self.config.ocr_request_fields.clone(),
             page_request_fields: self.config.ocr_page_request_fields.clone(),
+            trigger_reasons: self.config.ocr_trigger_reasons.clone(),
         }
     }
 
